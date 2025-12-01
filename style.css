@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #5289ff;
+}
+
+header {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.obs {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+/* EVENTOS */
+.evento {
+    background-color: #f2f6ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 6px solid #0d47a1;
+}
+
+.evento strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #0d47a1;
+}
+
+.evento span {
+    font-size: 14px;
+    color: #333;
+}
+
+.destaque {
+    background-color: #dbe6ff;
+    border-left: 6px solid #ff9800;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0d47a1;
+    color: white;
+    margin-top: 50px;
+}
